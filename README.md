@@ -11,7 +11,7 @@ Editor3D para juegos
 
 **Versión 1.0**
 
-Copyright (c) 2026 [NOMBRE DEL AUTOR]
+Copyright (c) 2026 alexmercer007
 
 Todos los derechos reservados.
 
@@ -115,7 +115,7 @@ Todos los derechos
 # MOTOR v0.1 SUPERBETA CUSTOM LICENSE
 **Version 1.0**
 
-Copyright (c) 2026 [AUTHOR NAME]
+Copyright (c) 2026 alexmercer007
 
 All rights reserved.
 
