@@ -1,0 +1,12 @@
+Editor3D/
+packages/
+x64/
+.vs/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.obj
+*.ilk
+*.exe
