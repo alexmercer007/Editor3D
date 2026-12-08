@@ -3,6 +3,10 @@ Editor3D para juegos
 
 ##
 
+ Español
+
+## 
+
 # LICENCIA PERSONALIZADA DEL MOTOR v0.1 SUPERBETA
 
 **Versión 1.0**
@@ -100,6 +104,10 @@ Esta licencia no transfiere los derechos de autor ni la propiedad del Motor Orig
 
 Todos los derechos
 
+
+##
+
+ Ingles
 
 ##
 
